@@ -1,46 +1,124 @@
-# Alok Yadav — Developer Portfolio
+# Alok Yadav | Personal Portfolio
 
-Responsive single-page Full-Stack Developer portfolio built with React, Vite, and CSS Modules.
+A modern, responsive and dynamic personal portfolio built with React and Vite. It showcases my technical skills, projects, education, certifications and development journey.
 
-## Local Development
+## 🚀 Live Demo
+
+[Visit My Portfolio](YOUR_LIVE_DEMO_URL)
+
+## 👨‍💻 About
+
+Hi, I'm Alok Yadav, a B.Tech Computer Science student and aspiring Full Stack Developer.
+
+I'm passionate about building modern web applications, creating responsive user interfaces and developing practical solutions through technology.
+
+Currently focusing on:
+- Frontend Development
+- React.js
+- JavaScript
+- Node.js
+- Backend Development
+- Full Stack Web Development
+
+## ✨ Features
+
+- Modern and responsive user interface
+- Dynamic project showcase
+- Dedicated skills section
+- About me and education sections
+- Certifications showcase
+- Contact section
+- Downloadable resume
+- Reusable React components
+- Organized and maintainable project structure
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | UI Development |
+| JavaScript | Application Logic |
+| Vite | Development and Build Tool |
+| CSS3 | Styling |
+| CSS Modules | Component-level Styling |
+| React Icons | Icons |
+
+## 📁 Project Structure
+
+```text
+my-portfolio/
+├── public/
+│   ├── images/
+│   ├── resume.pdf
+│   └── favicon.svg
+├── src/
+│   ├── assets/
+│   │   └── styles/
+│   ├── components/
+│   ├── sections/
+│   ├── data/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+├── README.md
+└── PROJECT-PLAN.md
+```
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/alokyadav-dev/alok-yadav-portfolio.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd alok-yadav-portfolio
+```
+
+3. Install dependencies:
 
 ```bash
 npm install
+```
+
+4. Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Production Build
+5. Create a production build:
 
 ```bash
 npm run build
-npm run preview
 ```
 
-## Adding a New Project
+## 📌 Featured Projects
 
-All projects are managed centrally in [`src/data/projects.js`](src/data/projects.js).
+Explore my portfolio for projects I've built and the technologies I've used.
 
-1. Save your project screenshot inside `public/images/projects/` using lowercase `kebab-case` naming (e.g., `public/images/projects/myntra-clone.png`).
-2. Add a new object to `src/data/projects.js`:
+## 📬 Connect With Me
 
-```js
-{
-  id: 4,
-  name: 'Myntra Clone',
-  description: 'Full-stack e-commerce application.',
-  image: '/images/projects/myntra-clone.png',
-  technologies: ['React.js', 'Node.js', 'MongoDB'],
-  github: 'https://github.com/alokyadav-dev/myntra-clone',
-  live: 'https://myntra-clone.vercel.app',
-  featured: true,
-}
-```
+- GitHub: https://github.com/alokyadav-dev
+- LinkedIn: https://www.linkedin.com/in/alokyadav-dev
+- Portfolio: [Live Website](YOUR_LIVE_DEMO_URL)
 
-Missing optional fields (`live`, `github`, `image`) are handled gracefully without broken links or images.
+---
 
-## Updating Other Content
+⭐ If you find my work interesting, feel free to explore my repositories.
 
-- **Profile, Bio, Socials, Education, Contact:** edit `src/data/portfolio.js`
-- **Skills:** edit `src/data/skills.js`
-- **Resume:** replace `public/resume.pdf`
-- **Profile Photo:** replace `public/images/profile/alok-yadav.jpg`
+**Built with React and passion for learning.**
+
+© 2026 Alok Yadav. All rights reserved.
