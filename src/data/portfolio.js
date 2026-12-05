@@ -13,7 +13,7 @@ export const portfolioData = {
       'B.Tech (CSE) student building full-stack MERN applications and solving algorithmic problems in Java.',
     profileImage: '/images/profile/alok-yadav.jpg',
     profileImageAlt: 'Alok Yadav — Full-Stack Developer portrait',
-    resumeUrl: '/resume.pdf',
+    resumeUrl: '/Resume-Alok.pdf',
     resumeFileName: 'Alok-Yadav-Resume.pdf',
   },
 
