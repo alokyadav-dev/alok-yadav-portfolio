@@ -4,7 +4,7 @@ A modern, responsive and dynamic personal portfolio built with React and Vite. I
 
 ## 🚀 Live Demo
 
-[Visit My Portfolio](YOUR_LIVE_DEMO_URL)
+Visit My Portfolio: https://alok-portfolio-deployment.vercel.app/
 
 ## 👨‍💻 About
 
@@ -113,7 +113,7 @@ Explore my portfolio for projects I've built and the technologies I've used.
 
 - GitHub: https://github.com/alokyadav-dev
 - LinkedIn: https://www.linkedin.com/in/alokyadav-dev
-- Portfolio: [Live Website](YOUR_LIVE_DEMO_URL)
+- Portfolio: Live Website: https://alok-portfolio-deployment.vercel.app/
 
 ---
 
